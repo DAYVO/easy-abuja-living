@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
@@ -118,6 +117,33 @@ const Landing = () => {
         </div>
       </section>
 
+      {/* Visual Showcase Section */}
+      <section className="px-4 lg:px-8 py-20">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+          <div className="animate-fade-in">
+            <img 
+              src="https://images.unsplash.com/photo-1531297484001-80022131f5a1" 
+              alt="Clean and modern technology setup"
+              className="rounded-xl shadow-2xl shadow-green-400/20"
+            />
+          </div>
+          <div className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
+            <h2 className="text-3xl lg:text-4xl font-bold mb-6 bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">
+              Clarity in Complexity
+            </h2>
+            <p className="text-gray-300 text-lg mb-8">
+              We distill vast amounts of city data into simple, actionable insights. LiveEasy's clean interface helps you navigate your day with confidence, free from information overload.
+            </p>
+            <Link to="/app">
+              <Button className="bg-blue-500 hover:bg-blue-600 text-white transition-all duration-200 hover:scale-105 px-6 py-3">
+                See it in Action
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Stats Section */}
       <section className="px-4 lg:px-8 py-16">
         <div className="max-w-7xl mx-auto">
@@ -164,6 +190,33 @@ const Landing = () => {
                 </div>
               </Card>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Second Visual Showcase */}
+      <section className="px-4 lg:px-8 py-20">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+          <div className="animate-fade-in md:order-last">
+            <img 
+              src="https://images.unsplash.com/photo-1493397212122-2b85dda8106b" 
+              alt="Modern architecture representing Abuja's growth"
+              className="rounded-xl shadow-2xl shadow-blue-400/20"
+            />
+          </div>
+          <div className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
+            <h2 className="text-3xl lg:text-4xl font-bold mb-6 bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">
+              Built for Community
+            </h2>
+            <p className="text-gray-300 text-lg mb-8">
+              LiveEasy is more than an app; it's a community platform. Share updates, report issues, and help make Abuja a better, smarter city for everyone.
+            </p>
+            <Link to="/app">
+              <Button className="bg-green-500 hover:bg-green-600 text-white transition-all duration-200 hover:scale-105 px-6 py-3">
+                Join the Community
+                <Users className="ml-2 h-4 w-4" />
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
