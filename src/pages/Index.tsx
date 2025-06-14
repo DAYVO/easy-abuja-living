@@ -60,21 +60,33 @@ const Index = () => {
             <Button 
               variant={activeModule === 'overview' ? 'default' : 'outline'} 
               onClick={() => setActiveModule('overview')} 
-              className="whitespace-nowrap transition-all duration-200 hover:scale-105"
+              className={`whitespace-nowrap transition-all duration-200 hover:scale-105 ${
+                activeModule === 'overview' 
+                  ? 'bg-primary text-white hover:bg-primary/90' 
+                  : 'border-gray-600 text-gray-300 bg-transparent hover:bg-gray-700 hover:text-white'
+              }`}
             >
               Overview
             </Button>
             <Button 
               variant={activeModule === 'power' ? 'default' : 'outline'} 
               onClick={() => setActiveModule('power')} 
-              className="whitespace-nowrap text-slate-900 transition-all duration-200 hover:scale-105"
+              className={`whitespace-nowrap transition-all duration-200 hover:scale-105 ${
+                activeModule === 'power' 
+                  ? 'bg-primary text-white hover:bg-primary/90' 
+                  : 'border-gray-600 text-gray-300 bg-transparent hover:bg-gray-700 hover:text-white'
+              }`}
             >
               PowerMap
             </Button>
             <Button 
               variant={activeModule === 'safety' ? 'default' : 'outline'} 
               onClick={() => setActiveModule('safety')} 
-              className="whitespace-nowrap text-slate-900 mx-0 my-0 px-[7px] text-base font-normal transition-all duration-200 hover:scale-105"
+              className={`whitespace-nowrap transition-all duration-200 hover:scale-105 ${
+                activeModule === 'safety' 
+                  ? 'bg-primary text-white hover:bg-primary/90' 
+                  : 'border-gray-600 text-gray-300 bg-transparent hover:bg-gray-700 hover:text-white'
+              }`}
             >
               SafeCommute
             </Button>
