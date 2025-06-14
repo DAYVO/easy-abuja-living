@@ -3,54 +3,41 @@ import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { ArrowRight, Zap, Shield, Map, Users, Star } from 'lucide-react';
 import { Link } from 'react-router-dom';
-
 const Landing = () => {
-  const features = [
-    {
-      icon: <Zap className="h-8 w-8 text-yellow-400" />,
-      title: 'Real-time Power Updates',
-      description: 'Track power outages and restoration across Abuja in real-time'
-    },
-    {
-      icon: <Shield className="h-8 w-8 text-green-400" />,
-      title: 'Safety Alerts',
-      description: 'Stay informed about safety incidents and commute conditions'
-    },
-    {
-      icon: <Map className="h-8 w-8 text-blue-400" />,
-      title: 'Interactive Maps',
-      description: 'Visual representation of power and safety data across the city'
-    },
-    {
-      icon: <Users className="h-8 w-8 text-purple-400" />,
-      title: 'Community Reports',
-      description: 'Submit and view reports from fellow Abuja residents'
-    }
-  ];
-
-  const testimonials = [
-    {
-      name: 'Amina K.',
-      location: 'Wuse District',
-      text: 'LiveEasy has made planning my day so much easier. I always know when to expect power.',
-      rating: 5
-    },
-    {
-      name: 'David O.',
-      location: 'Garki Area',
-      text: 'The safety alerts have helped me avoid dangerous areas during my commute.',
-      rating: 5
-    },
-    {
-      name: 'Sarah M.',
-      location: 'Maitama',
-      text: 'Finally, a reliable source for real-time information about Abuja!',
-      rating: 5
-    }
-  ];
-
-  return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white">
+  const features = [{
+    icon: <Zap className="h-8 w-8 text-yellow-400" />,
+    title: 'Real-time Power Updates',
+    description: 'Track power outages and restoration across Abuja in real-time'
+  }, {
+    icon: <Shield className="h-8 w-8 text-green-400" />,
+    title: 'Safety Alerts',
+    description: 'Stay informed about safety incidents and commute conditions'
+  }, {
+    icon: <Map className="h-8 w-8 text-blue-400" />,
+    title: 'Interactive Maps',
+    description: 'Visual representation of power and safety data across the city'
+  }, {
+    icon: <Users className="h-8 w-8 text-purple-400" />,
+    title: 'Community Reports',
+    description: 'Submit and view reports from fellow Abuja residents'
+  }];
+  const testimonials = [{
+    name: 'Amina K.',
+    location: 'Wuse District',
+    text: 'LiveEasy has made planning my day so much easier. I always know when to expect power.',
+    rating: 5
+  }, {
+    name: 'David O.',
+    location: 'Garki Area',
+    text: 'The safety alerts have helped me avoid dangerous areas during my commute.',
+    rating: 5
+  }, {
+    name: 'Sarah M.',
+    location: 'Maitama',
+    text: 'Finally, a reliable source for real-time information about Abuja!',
+    rating: 5
+  }];
+  return <div className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white">
       {/* Header */}
       <header className="px-4 lg:px-8 py-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
@@ -76,11 +63,15 @@ const Landing = () => {
           <h1 className="text-4xl lg:text-6xl xl:text-7xl font-bold mb-6 bg-gradient-to-r from-green-400 via-blue-400 to-purple-400 bg-clip-text text-transparent animate-fade-in">
             Live Easy in Abuja
           </h1>
-          <p className="text-xl lg:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto animate-fade-in" style={{ animationDelay: '0.2s' }}>
+          <p className="text-xl lg:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto animate-fade-in" style={{
+          animationDelay: '0.2s'
+        }}>
             Real-time intelligence for smart living. Track power, safety, traffic, and community updates across Nigeria's capital.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in" style={{ animationDelay: '0.4s' }}>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in" style={{
+          animationDelay: '0.4s'
+        }}>
             <Link to="/app">
               <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white px-8 py-4 text-lg rounded-lg transition-all duration-200 hover:scale-105">
                 Get Started Free
@@ -102,17 +93,13 @@ const Landing = () => {
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {features.map((feature, index) => (
-              <Card 
-                key={index} 
-                className="bg-gray-800/50 border-gray-700 p-6 hover:bg-gray-800/70 transition-all duration-300 hover:scale-105 animate-fade-in"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
+            {features.map((feature, index) => <Card key={index} className="bg-gray-800/50 border-gray-700 p-6 hover:bg-gray-800/70 transition-all duration-300 hover:scale-105 animate-fade-in" style={{
+            animationDelay: `${index * 0.1}s`
+          }}>
                 <div className="mb-4">{feature.icon}</div>
                 <h3 className="text-xl font-semibold mb-2 text-white">{feature.title}</h3>
                 <p className="text-gray-400">{feature.description}</p>
-              </Card>
-            ))}
+              </Card>)}
           </div>
         </div>
       </section>
@@ -121,13 +108,11 @@ const Landing = () => {
       <section className="px-4 lg:px-8 py-20">
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div className="animate-fade-in">
-            <img 
-              src="https://images.unsplash.com/photo-1531297484001-80022131f5a1" 
-              alt="Clean and modern technology setup"
-              className="rounded-xl shadow-2xl shadow-green-400/20"
-            />
+            <img alt="Clean and modern technology setup" className="rounded-xl shadow-2xl shadow-green-400/20" src="https://images.unsplash.com/photo-1531297484001-80022131f5a1" />
           </div>
-          <div className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
+          <div className="animate-fade-in" style={{
+          animationDelay: '0.2s'
+        }}>
             <h2 className="text-3xl lg:text-4xl font-bold mb-6 bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">
               Clarity in Complexity
             </h2>
@@ -152,11 +137,15 @@ const Landing = () => {
               <div className="text-4xl lg:text-5xl font-bold text-green-400 mb-2">24/7</div>
               <div className="text-gray-300">Real-time Monitoring</div>
             </div>
-            <div className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
+            <div className="animate-fade-in" style={{
+            animationDelay: '0.2s'
+          }}>
               <div className="text-4xl lg:text-5xl font-bold text-blue-400 mb-2">1000+</div>
               <div className="text-gray-300">Daily Active Users</div>
             </div>
-            <div className="animate-fade-in" style={{ animationDelay: '0.4s' }}>
+            <div className="animate-fade-in" style={{
+            animationDelay: '0.4s'
+          }}>
               <div className="text-4xl lg:text-5xl font-bold text-purple-400 mb-2">99.9%</div>
               <div className="text-gray-300">Uptime Reliability</div>
             </div>
@@ -172,24 +161,18 @@ const Landing = () => {
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {testimonials.map((testimonial, index) => (
-              <Card 
-                key={index} 
-                className="bg-gray-800/50 border-gray-700 p-6 hover:bg-gray-800/70 transition-all duration-300 hover:scale-105 animate-fade-in"
-                style={{ animationDelay: `${index * 0.2}s` }}
-              >
+            {testimonials.map((testimonial, index) => <Card key={index} className="bg-gray-800/50 border-gray-700 p-6 hover:bg-gray-800/70 transition-all duration-300 hover:scale-105 animate-fade-in" style={{
+            animationDelay: `${index * 0.2}s`
+          }}>
                 <div className="flex mb-4">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
-                  ))}
+                  {[...Array(testimonial.rating)].map((_, i) => <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />)}
                 </div>
                 <p className="text-gray-300 mb-4 italic">"{testimonial.text}"</p>
                 <div>
                   <div className="font-semibold text-white">{testimonial.name}</div>
                   <div className="text-sm text-gray-400">{testimonial.location}</div>
                 </div>
-              </Card>
-            ))}
+              </Card>)}
           </div>
         </div>
       </section>
@@ -198,13 +181,11 @@ const Landing = () => {
       <section className="px-4 lg:px-8 py-20">
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div className="animate-fade-in md:order-last">
-            <img 
-              src="https://images.unsplash.com/photo-1493397212122-2b85dda8106b" 
-              alt="Modern architecture representing Abuja's growth"
-              className="rounded-xl shadow-2xl shadow-blue-400/20"
-            />
+            <img src="https://images.unsplash.com/photo-1493397212122-2b85dda8106b" alt="Modern architecture representing Abuja's growth" className="rounded-xl shadow-2xl shadow-blue-400/20" />
           </div>
-          <div className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
+          <div className="animate-fade-in" style={{
+          animationDelay: '0.2s'
+        }}>
             <h2 className="text-3xl lg:text-4xl font-bold mb-6 bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">
               Built for Community
             </h2>
@@ -246,8 +227,6 @@ const Landing = () => {
           <p>&copy; 2024 LiveEasy.ng. Making Abuja living easier, one update at a time.</p>
         </div>
       </footer>
-    </div>
-  );
+    </div>;
 };
-
 export default Landing;
