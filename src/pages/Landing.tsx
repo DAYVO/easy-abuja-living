@@ -88,15 +88,15 @@ const Landing = () => {
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </Link>
-            <Button variant="outline" size="lg" className="border-gray-600 text-gray-300 bg-transparent hover:bg-gray-700 hover:text-white px-8 py-4 text-lg rounded-lg transition-all duration-200 hover:scale-105">
-              Learn More
+            <Button asChild variant="outline" size="lg" className="border-gray-600 text-gray-300 bg-transparent hover:bg-gray-700 hover:text-white px-8 py-4 text-lg rounded-lg transition-all duration-200 hover:scale-105">
+              <a href="#features">Learn More</a>
             </Button>
           </div>
         </div>
       </section>
 
       {/* Features Section */}
-      <section className="px-4 lg:px-8 py-16 bg-gray-800/30">
+      <section id="features" className="px-4 lg:px-8 py-16 bg-gray-800/30">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl lg:text-4xl font-bold text-center mb-12 bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">
             Everything You Need
