@@ -111,7 +111,7 @@ const Index = () => {
       {/* Floating Action Button */}
       <Button 
         onClick={() => setShowReportForm(true)} 
-        className="fixed bottom-6 right-6 rounded-full w-14 h-14 bg-green-500 hover:bg-green-600 shadow-lg transition-all duration-300 hover:scale-110 animate-bounce" 
+        className="fixed bottom-6 right-6 rounded-full w-14 h-14 bg-green-500 hover:bg-green-600 shadow-lg transition-all duration-300 hover:scale-110 animate-bounce-intro" 
         size="icon"
       >
         <Plus className="h-6 w-6 transition-transform duration-200" />

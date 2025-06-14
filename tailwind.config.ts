@@ -110,6 +110,17 @@ export default {
 						transform: 'scale(1)'
 					}
 				},
+				'bounce-intro': {
+					'0%, 100%': {
+						transform: 'translateY(0)',
+					},
+					'10%, 30%, 50%, 70%, 90%': {
+						transform: 'translateY(-4px)',
+					},
+					'20%, 40%, 60%, 80%': {
+						transform: 'translateY(0)',
+					}
+				},
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
@@ -117,6 +128,7 @@ export default {
 				'fade-in-out': 'fade-in-out 1.4s ease-in-out infinite',
 				'fade-in': 'fade-in 0.5s ease-out',
 				'scale-in': 'scale-in 0.3s ease-out',
+				'bounce-intro': 'bounce-intro 2s ease-in-out',
 			}
 		}
 	},
