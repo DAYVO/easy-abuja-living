@@ -59,7 +59,11 @@ export const PowerMap: React.FC<PowerMapProps> = ({ isCompact = false }) => {
               className="flex items-center justify-between p-3 bg-gray-700/30 rounded-lg border border-gray-600/50 hover:bg-gray-700/50 transition-colors"
             >
               <div className="flex items-center gap-3">
-                <div className={`w-3 h-3 rounded-full ${getStatusColor(zone.status)}`}></div>
+                <div
+                  className={`w-3 h-3 rounded-full ${getStatusColor(zone.status)} ${
+                    zone.status === 'on' ? 'animate-fade-in-out' : ''
+                  }`}
+                ></div>
                 <div>
                   <div className="font-medium text-white">{zone.zone}</div>
                   <div className="text-xs text-gray-400">{zone.lastUpdated}</div>
